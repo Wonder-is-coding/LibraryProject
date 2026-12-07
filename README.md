@@ -80,6 +80,5 @@ Functions:
 The main function runs the Library Management System. It displays a menu and allows users to select different operations.
 It uses a switch statement to process the user's choice and call the appropriate Library function. A loop keeps the menu running until the user chooses to exit.
 
-UML
  
 
